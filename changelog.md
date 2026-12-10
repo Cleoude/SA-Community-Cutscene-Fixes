@@ -1102,3 +1102,14 @@
 - LVPD Police bikes added.
 - Janitor and Triad wear LVPD motor outfits. 
 - Punch and collapse sounds added when CJ hit Zee
+
+# A Home in the Hills
+- Kendl has new outfit in LV
+- Woozie has new outfit in LV Missions
+- Character’s height fixed
+- CJ and Madd Dogg’s handshake fixed
+- Madd Dogg’s hand skin tone fixed
+- The exterior of the plane has been fixed—now there are clouds and a sky. Also, the camera shakes. A smooth transition to the open world has been added when CJ jumps out of the plane.
+- Triads' weapon accuracy fixed.
+- Bfyst and Gangrl3 models changed to hispanic prostitutes
+- Big Poppa has special character now.

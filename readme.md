@@ -108,7 +108,8 @@ Elmar Muradov
 - LC Peds
 - Army Zero
 - Casual Zero
-- IG Triad Security Guard 
+- IG Triad Security Guard
+- LV Kendl 
 
 **brooklynzsmac**
 - Stewardess
@@ -142,6 +143,7 @@ Elmar Muradov
 - Wounded Pulaski & Hernandez
 - Salvatore2
 - Indian Driver
+- Big Poppa
 
 **deadman23**
 - Cutscene Peds
