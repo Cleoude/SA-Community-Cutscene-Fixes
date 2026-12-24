@@ -188,6 +188,7 @@ Elmar Muradov
 - Dippo Lighter Fluid
 - LC Taxi
 - Caligula Securicar
+- Headphone
 
 **Zacary_08**
 - Mobile Hands Support
@@ -219,6 +220,7 @@ Elmar Muradov
 - Triads Security Guard
 - Janitor Cop
 - Triad Cop
+- Mansion Paul and Maccer
 
 **Antonín Šimara**
 - Gangs & Characters
@@ -282,6 +284,7 @@ Elmar Muradov
 
 **𝙴𝙽𝙹´𝚂 𝙵𝙰𝙼**
 - Zero's Head 
+- Toreno
 
 **Matt1010**
 - Artwork Smoke

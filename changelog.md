@@ -45,7 +45,8 @@
 - Cuts.img fixed. Now you can access all cutscenes.
 - LPP Chars added as extra.
 - Some peds are restored
-- Vehicle Lines.txt removed because some issues in game. We had to use dat and handling filesç
+- Vehicle Lines.txt removed because some issues in game. We had to use dat and handling files
+- Subtitle sync added (Separate text and order for each line of dialogue, wip)
 
 ## DLC's
 
@@ -1113,3 +1114,16 @@
 - Triads' weapon accuracy fixed.
 - Bfyst and Gangrl3 models changed to hispanic prostitutes
 - Big Poppa has special character now.
+
+# Vertical Bird
+- Headphones added
+- Subtitle sync added (Separate text and order for each line of dialogue, just for this scene)
+- Maccer’s neck fixed
+- Paul and Maccer have new outfits in Mansion Missions
+- Cutscene objects Improved
+- Maccer’s hand colliding fixed
+- Paul’s legs fixed
+- Paul holds the mixer table correctly
+- Paul hand colliding fixed
+- Maccer’s height fixed
+- Toreno has new outfit for LS Missions.

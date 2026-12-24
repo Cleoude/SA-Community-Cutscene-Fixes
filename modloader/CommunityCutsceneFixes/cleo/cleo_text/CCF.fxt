@@ -5,10 +5,7 @@ IMPALER Impaler
 INT1_EJ ~z~Come on, CJ? You can't keep up with the fat man?
 SWE3a22 ~z~Nigga, shake 'em up again.
 SWE4a15 ~z~Yeah...
-SWE6B13 ~z~Ïrale vato. Who's this pendejo?
-SWE6B23 ~z~Ïrale pendejo you lucky. That's right, you lucky Cesar's spoken for you
 SMO2a06 ~z~The gang's real important, CJ, you know that!
-SMO2b03 ~z~Hey - excusee me, Jose. Yo soy El Grando Smokio,
 SMO2b20 ~z~Motherfucker...
 SMO2b14 ~z~Oh, what's up with this shit, man?
 SMO2b15 ~z~- Man, let me get the heater on this...~n~- Damn, fuck this, man.
@@ -73,7 +70,6 @@ CAT3@10 ~z~- I'm gonna torture your sorry ass!~n~- No, baby. No. Please no.
 MCAT02A ~z~Heeeey, what's happening?
 BCE4@13 ~z~CJ. Carl Johnson.
 MTRU02A ~z~What's happening?
-GAR1C06 ~z~Ïrale, let's get to work.
 GAR1c26 ~z~Ey!
 GAR3a12 ~z~Yeeah!
 SYN1_YJ ~z~We better split up and get outta here. I'll meet you back at the garage, eh!
@@ -85,8 +81,6 @@ WOO1@35 ~z~- Go, go!~n~- Kick ass, maniac Burstone!
 WOO1@36 ~z~- Come on, Burstone!~n~- Come on, Burstone!
 WOO1@37 ~z~- Rrrrgh!~n~- Come on! Go, go, go! Come on, you can do it!
 WOO1@38 ~z~Burstone, you suck!
-FAR2A08 ~z~Ïrale, ese.
-FAR3B05 ~z~Hey, chale g�ero, we ain't torching nada!
 MCAT03B ~z~Catalina? Is that you, again?
 SYN3A10 ~z~I don't know what you're talking about, man! Augh, my throat!
 SYN3A16 ~z~Hahaha! I almost had you, man.
@@ -99,7 +93,7 @@ MTOR01A ~z~Speak on it.
 SYN5_GM ~z~Too late, man, he's tripping out, holmes!
 WOO2@16 ~z~Yeah, although I've trained my other senses to a point
 INT1B04 ~z~- Not for the past 5 years she wasn't, nigga.~n~- Oh, come on with this...
-INT1B09 ~z~- they ain't nothin' but low lives.~n~- Look, I love him! And what the fuck are you?
+INT1B09 ~z~- they ain't nothin' but a bunch of low lives.~n~- Look, I love him! And what the fuck are you?
 INT1B29 ~z~- Oh, shit - here we go again.~n~- Fucking asshole.
 GAR1_AG ~z~Last I heard, he was working at a garage over Easter Basin.
 STL5_AA ~z~Hey, CJ, how's it going with that crazy bitch, eh?
@@ -168,3 +162,5 @@ CAS11EI ~z~My fuckin' restaurant! It's ruined!
 CAS11EJ ~z~Whack that cocksucker already!
 CAS11EK ~z~Fine! I'll bury you myself, you mook!
 CS11A13 ~z~A hit in Liberty City? Cool, but I'mma need some backup.
+BH2@34 ~z~Yeah!
+BH2@35 ~z~Uh, what's going on?
