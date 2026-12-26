@@ -1127,3 +1127,17 @@
 - Paul hand colliding fixed
 - Maccer’s height fixed
 - Toreno has new outfit for LS Missions.
+
+# Homecoming
+- CJ’s arm colliding fixed
+- Cutscene place changed
+- Toreno has new outfit for LS Missions.
+- Toreno's phone pickup fixed
+- The way the phone is placed on the table fixed
+- Pistol changed and CJ’s holding fixed
+- Sweet has new outfit after getting out from prison
+- Character’s height fixed
+- Sweet’s suitcase holding fixed
+- Character’s floating fixed
+- Cutscene position changed
+- CJ’s eyes fixed

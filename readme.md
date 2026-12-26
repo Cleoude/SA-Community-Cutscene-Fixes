@@ -221,6 +221,7 @@ Elmar Muradov
 - Janitor Cop
 - Triad Cop
 - Mansion Paul and Maccer
+- After Prison Sweet
 
 **Antonín Šimara**
 - Gangs & Characters
